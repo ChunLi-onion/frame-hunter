@@ -43,7 +43,9 @@ def fetch(cfg: dict) -> dict:
         "area": "cn",
     }
     raw_jobs: list[dict] = []
+    processed = 0
     page = 1
+    bg_include = cfg.get("bg_include") or []
     try:
         while True:
             params["pageIndex"] = page
@@ -56,7 +58,10 @@ def fetch(cfg: dict) -> dict:
             data = body["Data"]
             posts = data.get("Posts") or []
             count = data.get("Count", 0)
+            processed += len(posts)
             for it in posts:
+                if bg_include and it.get("BGName") not in bg_include:
+                    continue
                 url = (it.get("PostURL") or "").replace("http://", "https://")
                 raw_jobs.append({
                     "native_id": it.get("PostId"),
@@ -65,8 +70,9 @@ def fetch(cfg: dict) -> dict:
                     "location": it.get("LocationName", ""),
                     "employment": "社招",
                     "url": url,
+                    "published_at": it.get("LastUpdateTime"),
                 })
-            if not posts or len(raw_jobs) >= count:
+            if not posts or processed >= count:
                 break
             page += 1
             time.sleep(PAGE_DELAY)

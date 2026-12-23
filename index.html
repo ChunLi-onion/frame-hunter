@@ -4,7 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Hunter · 渲染 / 引擎岗位情报台</title>
-  <meta name="description" content="上海游戏公司渲染、引擎、图形方向岗位的每日新增看板">
+  <meta name="description" content="上海游戏公司渲染、引擎、图形、技术美术方向岗位的每日新增看板">
+  <link rel="alternate" type="application/rss+xml" title="Hunter 新增岗位 RSS" href="feed.xml">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231b1b18'/%3E%3Ctext x='16' y='23' font-family='Arial' font-size='20' font-weight='700' text-anchor='middle' fill='%23fffdf9'%3EH%3C/text%3E%3C/svg%3E">
   <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
@@ -14,7 +16,7 @@
         <div class="logo" aria-hidden="true">H</div>
         <div>
           <h1>Hunter</h1>
-          <p>渲染 / 引擎 / 图形岗位情报台 · 上海</p>
+          <p>渲染 / 引擎 / 图形 / 技术美术岗位情报台 · 上海</p>
         </div>
       </div>
       <dl class="stats">
@@ -41,7 +43,15 @@
   <main class="page">
     <section id="health" class="health" aria-label="数据源状态"></section>
 
+    <section id="trend" class="trend" aria-label="各公司近 30 天在招岗位趋势" hidden></section>
+
+    <section id="season" class="trend" aria-label="各公司岗位发布月份的分布" hidden></section>
+
     <section class="filters" aria-label="筛选">
+      <div class="filter-row">
+        <span class="filter-label">搜索</span>
+        <input id="search" class="search-input" type="search" placeholder="搜索岗位标题、公司、类别…" autocomplete="off" aria-label="搜索岗位">
+      </div>
       <div class="filter-row">
         <span class="filter-label">公司</span>
         <div id="company-filters" class="chips"></div>
@@ -49,6 +59,10 @@
       <div class="filter-row">
         <span class="filter-label">关键词</span>
         <div id="keyword-filters" class="chips"></div>
+      </div>
+      <div class="filter-row">
+        <span class="filter-label">投递</span>
+        <div id="status-filters" class="chips"></div>
       </div>
       <div class="filter-row toggles">
         <label class="switch">
@@ -70,6 +84,7 @@
 
   <footer class="foot">
     <p>数据来自各公司公开招聘页面，仅供个人求职参考 · 每日自动采集一次 · 不转载岗位全文</p>
+    <p><a href="feed.xml">RSS 订阅新增岗位</a></p>
   </footer>
 
   <script src="assets/app.js"></script>

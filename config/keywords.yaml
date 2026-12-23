@@ -7,6 +7,8 @@ include:
   - 图形
   - 光追
   - 着色器
+  - 技术美术
+  - Technical Artist
   - Rendering
   - Graphics
   - Shader
@@ -22,6 +24,9 @@ exclude:
   - 销售
   - 市场
   - 引擎测试
+  - 游戏测试
+  - 测试
+  - 导演
   # 云 / AI 基础设施方向
   - 产品经理
   - 运维

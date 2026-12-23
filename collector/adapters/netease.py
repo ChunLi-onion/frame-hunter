@@ -65,6 +65,7 @@ def _parse_page(html: str) -> tuple[list[dict], int | None]:
             "location": location,
             "employment": "社会招聘",
             "url": f"https://hr.163.com/job-detail.html?id={native_id}",
+            "published_at": col_text("li-six") or None,
             "_department": department,
         })
     return jobs, total

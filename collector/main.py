@@ -10,10 +10,13 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
 import sys
 import time
-from datetime import date, datetime
+from datetime import date, datetime, timedelta, timezone
+from email.utils import format_datetime
 from pathlib import Path
+from xml.sax.saxutils import escape as xml_escape
 
 COLLECTOR_DIR = Path(__file__).resolve().parent
 ROOT = COLLECTOR_DIR.parent
@@ -26,9 +29,106 @@ from adapters import ADAPTERS  # noqa: E402
 from models import SCHEMA_VERSION, build_job  # noqa: E402
 
 DATA_PATH = ROOT / "data" / "jobs.json"
+HISTORY_PATH = ROOT / "data" / "history.json"
+FEED_PATH = ROOT / "feed.xml"
 COMPANIES_PATH = ROOT / "config" / "companies.yaml"
 KEYWORDS_PATH = ROOT / "config" / "keywords.yaml"
 CLOSED_RETENTION_DAYS = 30
+SITE_URL = "https://chunli-onion.github.io/frame-hunter/"
+CST = timezone(timedelta(hours=8))
+
+
+def _feed_date(day: str, hour: int = 9) -> str:
+    """把 YYYY-MM-DD 转成 RFC 822 时间（按北京时间当天 hour 点）。"""
+    try:
+        d = date.fromisoformat(day)
+    except (TypeError, ValueError):
+        d = date.today()
+    dt = datetime(d.year, d.month, d.day, hour, 0, 0, tzinfo=CST).astimezone(timezone.utc)
+    return format_datetime(dt, usegmt=True)
+
+
+def write_feed(jobs: list[dict], generated_at: str) -> None:
+    """输出 RSS 2.0：最新首次发现的在招岗位（最多 60 条）。"""
+    items = [j for j in jobs if not j.get("closed_on")]
+    items.sort(key=lambda j: j.get("first_seen") or "", reverse=True)
+    items = items[:60]
+    parts = [
+        '<?xml version="1.0" encoding="UTF-8"?>',
+        '<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">',
+        "<channel>",
+        "<title>Hunter · 渲染 / 引擎岗位新增</title>",
+        f"<link>{xml_escape(SITE_URL)}</link>",
+        f'<atom:link href="{xml_escape(SITE_URL + "feed.xml")}" rel="self" type="application/rss+xml"/>',
+        "<description>上海游戏公司渲染、引擎、图形、技术美术方向社招岗位的新增情报（每日更新）</description>",
+        "<language>zh-CN</language>",
+    ]
+    try:
+        build_dt = datetime.fromisoformat(generated_at).astimezone(timezone.utc)
+        parts.append(f"<lastBuildDate>{format_datetime(build_dt, usegmt=True)}</lastBuildDate>")
+    except (TypeError, ValueError):
+        pass
+    for j in items:
+        desc = " · ".join(x for x in [j.get("location"), j.get("category"), j.get("employment")] if x)
+        desc = f"{desc} · 首次发现 {j.get('first_seen')}" if desc else f"首次发现 {j.get('first_seen')}"
+        parts += [
+            "<item>",
+            f"<title>{xml_escape('[' + str(j.get('company', '')) + '] ' + str(j.get('title', '')))}</title>",
+            f"<link>{xml_escape(str(j.get('url', '')))}</link>",
+            f'<guid isPermaLink="false">{xml_escape(str(j.get("key", "")))}</guid>',
+            f"<pubDate>{_feed_date(j.get('first_seen'))}</pubDate>",
+            f"<description>{xml_escape(desc)}</description>",
+            "</item>",
+        ]
+    parts += ["</channel>", "</rss>", ""]
+    FEED_PATH.write_text("\n".join(parts), encoding="utf-8", newline="\n")
+
+
+def update_history(jobs: list[dict], company_names: list[str], today: str) -> None:
+    """每日在招快照：记录每家公司当天在招数，供页面画趋势，不受以后规则变更影响。"""
+    hist = {"schema_version": 1, "snapshots": []}
+    if HISTORY_PATH.exists():
+        try:
+            with open(HISTORY_PATH, "r", encoding="utf-8") as f:
+                hist = json.load(f) or hist
+        except (ValueError, OSError):
+            pass
+    snaps = [s for s in hist.get("snapshots", []) if isinstance(s, dict) and s.get("date")]
+    active: dict[str, int] = {}
+    for j in jobs:
+        if j.get("closed_on"):
+            continue
+        active[j.get("company", "")] = active.get(j.get("company", ""), 0) + 1
+    counts = {name: active.get(name, 0) for name in company_names}
+    for name, n in active.items():
+        counts.setdefault(name, n)
+    snaps = [s for s in snaps if s.get("date") != today]
+    snaps.append({"date": today, "total": sum(counts.values()), "active": counts})
+    snaps.sort(key=lambda s: s["date"])
+    hist = {"schema_version": 1, "snapshots": snaps[-400:]}
+    HISTORY_PATH.write_text(json.dumps(hist, ensure_ascii=False, indent=2) + "\n", encoding="utf-8", newline="\n")
+
+
+def notify_ntfy(new_today: list[dict]) -> None:
+    """可选：设置环境变量 NTFY_TOPIC 后，有新岗位时推送一条 ntfy 通知。"""
+    topic = (os.environ.get("NTFY_TOPIC") or "").strip()
+    if not topic or not new_today:
+        return
+    lines = [f"[{j.get('company')}] {j.get('title')}  {j.get('location')}" for j in new_today[:15]]
+    if len(new_today) > 15:
+        lines.append(f"…另有 {len(new_today) - 15} 条")
+    body = "\n".join(lines) + "\n" + SITE_URL
+    try:
+        import requests
+        resp = requests.post(
+            f"https://ntfy.sh/{topic}",
+            data=body.encode("utf-8"),
+            headers={"Title": f"Hunter: {len(new_today)} new job(s)", "Click": SITE_URL, "Tags": "briefcase"},
+            timeout=15,
+        )
+        print(f"ntfy 推送: HTTP {resp.status_code}")
+    except Exception as exc:  # 推送失败不影响采集结果
+        print(f"ntfy 推送失败: {type(exc).__name__}: {exc}"[:160])
 
 
 def load_yaml(path: Path):
@@ -190,9 +290,10 @@ def main() -> int:
     for s in sources:
         s["new"] = sum(1 for j in new_today if j.get("company") == s["company"])
 
+    generated_at = datetime.now().astimezone().isoformat(timespec="seconds")
     state = {
         "schema_version": SCHEMA_VERSION,
-        "generated_at": datetime.now().astimezone().isoformat(timespec="seconds"),
+        "generated_at": generated_at,
         "sources": sources,
         "jobs": jobs,
     }
@@ -200,6 +301,9 @@ def main() -> int:
     with open(DATA_PATH, "w", encoding="utf-8", newline="\n") as f:
         json.dump(state, f, ensure_ascii=False, indent=2)
         f.write("\n")
+    write_feed(jobs, generated_at)
+    update_history(jobs, [s["company"] for s in sources], today)
+    notify_ntfy(new_today)
 
     active = sum(1 for j in jobs if not j.get("closed_on"))
     print(f"== Hunter 采集 {today} ==")

@@ -1,20 +1,20 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T09:14:56+00:00",
+  "generated_at": "2026-12-23T19:13:21+08:00",
   "sources": [
     {
       "company": "米哈游",
       "status": "ok",
-      "fetched": 656,
-      "matched": 10,
+      "fetched": 657,
+      "matched": 17,
       "error": null,
       "new": 0
     },
     {
       "company": "腾讯",
       "status": "ok",
-      "fetched": 1628,
-      "matched": 4,
+      "fetched": 820,
+      "matched": 7,
       "error": null,
       "new": 0
     },
@@ -22,7 +22,47 @@
       "company": "网易游戏",
       "status": "ok",
       "fetched": 1380,
-      "matched": 13,
+      "matched": 20,
+      "error": null,
+      "new": 0
+    },
+    {
+      "company": "莉莉丝",
+      "status": "ok",
+      "fetched": 87,
+      "matched": 2,
+      "error": null,
+      "new": 0
+    },
+    {
+      "company": "叠纸游戏",
+      "status": "ok",
+      "fetched": 317,
+      "matched": 1,
+      "error": null,
+      "new": 0
+    },
+    {
+      "company": "沐瞳",
+      "status": "ok",
+      "fetched": 106,
+      "matched": 2,
+      "error": null,
+      "new": 0
+    },
+    {
+      "company": "心动",
+      "status": "ok",
+      "fetched": 35,
+      "matched": 2,
+      "error": null,
+      "new": 0
+    },
+    {
+      "company": "鹰角",
+      "status": "ok",
+      "fetched": 12,
+      "matched": 6,
       "error": null,
       "new": 0
     }
@@ -36,6 +76,7 @@
       "location": "上海",
       "employment": "社招",
       "url": "https://jobs.mihoyo.com/#/position/5819",
+      "published_at": null,
       "matched": [
         "引擎"
       ],
@@ -51,6 +92,7 @@
       "location": "上海",
       "employment": "社招",
       "url": "https://jobs.mihoyo.com/#/position/9659",
+      "published_at": null,
       "matched": [
         "引擎"
       ],
@@ -66,6 +108,7 @@
       "location": "上海",
       "employment": "社招",
       "url": "https://jobs.mihoyo.com/#/position/5817",
+      "published_at": null,
       "matched": [
         "引擎"
       ],
@@ -81,6 +124,7 @@
       "location": "上海",
       "employment": "社招",
       "url": "https://jobs.mihoyo.com/#/position/9666",
+      "published_at": null,
       "matched": [
         "引擎"
       ],
@@ -96,6 +140,7 @@
       "location": "上海",
       "employment": "社招",
       "url": "https://jobs.mihoyo.com/#/position/9658",
+      "published_at": null,
       "matched": [
         "引擎"
       ],
@@ -111,6 +156,7 @@
       "location": "上海",
       "employment": "社招",
       "url": "https://jobs.mihoyo.com/#/position/9526",
+      "published_at": null,
       "matched": [
         "渲染"
       ],
@@ -126,6 +172,7 @@
       "location": "上海",
       "employment": "社招",
       "url": "https://jobs.mihoyo.com/#/position/7735",
+      "published_at": null,
       "matched": [
         "渲染"
       ],
@@ -141,6 +188,7 @@
       "location": "上海",
       "employment": "社招",
       "url": "https://jobs.mihoyo.com/#/position/6333",
+      "published_at": null,
       "matched": [
         "引擎"
       ],
@@ -156,6 +204,7 @@
       "location": "上海",
       "employment": "社招",
       "url": "https://jobs.mihoyo.com/#/position/6282",
+      "published_at": null,
       "matched": [
         "渲染"
       ],
@@ -171,6 +220,7 @@
       "location": "上海",
       "employment": "社招",
       "url": "https://jobs.mihoyo.com/#/position/5640",
+      "published_at": null,
       "matched": [
         "引擎"
       ],
@@ -186,6 +236,7 @@
       "location": "上海",
       "employment": "社招",
       "url": "https://careers.tencent.com/jobdesc.html?postId=2102663178751229952",
+      "published_at": "2026-12-22",
       "matched": [
         "引擎"
       ],
@@ -201,6 +252,7 @@
       "location": "上海",
       "employment": "社招",
       "url": "https://careers.tencent.com/jobdesc.html?postId=2094710381053394944",
+      "published_at": "2026-12-04",
       "matched": [
         "引擎"
       ],
@@ -216,6 +268,7 @@
       "location": "上海",
       "employment": "社招",
       "url": "https://careers.tencent.com/jobdesc.html?postId=2112811647805599744",
+      "published_at": "2026-11-26",
       "matched": [
         "引擎",
         "图形"
@@ -232,6 +285,7 @@
       "location": "上海",
       "employment": "社招",
       "url": "https://careers.tencent.com/jobdesc.html?postId=2082308285108764672",
+      "published_at": "2026-11-26",
       "matched": [
         "引擎"
       ],
@@ -247,8 +301,10 @@
       "location": "上海市",
       "employment": "社招",
       "url": "https://hr.163.com/job-detail.html?id=78388",
+      "published_at": "2026-11-27",
       "matched": [
-        "渲染"
+        "渲染",
+        "技术美术"
       ],
       "first_seen": "2026-12-23",
       "last_seen": "2026-12-23",
@@ -262,6 +318,7 @@
       "location": "上海市",
       "employment": "社招",
       "url": "https://hr.163.com/job-detail.html?id=65340",
+      "published_at": "2026-11-24",
       "matched": [
         "引擎"
       ],
@@ -277,8 +334,10 @@
       "location": "上海市",
       "employment": "社招",
       "url": "https://hr.163.com/job-detail.html?id=77573",
+      "published_at": "2026-10-19",
       "matched": [
-        "渲染"
+        "渲染",
+        "技术美术"
       ],
       "first_seen": "2026-12-23",
       "last_seen": "2026-12-23",
@@ -292,6 +351,7 @@
       "location": "上海市",
       "employment": "社招",
       "url": "https://hr.163.com/job-detail.html?id=79397",
+      "published_at": "2026-10-19",
       "matched": [
         "引擎"
       ],
@@ -307,6 +367,7 @@
       "location": "上海市",
       "employment": "社招",
       "url": "https://hr.163.com/job-detail.html?id=67502",
+      "published_at": "2026-10-15",
       "matched": [
         "渲染",
         "引擎"
@@ -323,6 +384,7 @@
       "location": "上海市",
       "employment": "社招",
       "url": "https://hr.163.com/job-detail.html?id=75444",
+      "published_at": "2026-10-15",
       "matched": [
         "引擎"
       ],
@@ -338,6 +400,7 @@
       "location": "上海市",
       "employment": "社招",
       "url": "https://hr.163.com/job-detail.html?id=75663",
+      "published_at": "2026-10-14",
       "matched": [
         "引擎"
       ],
@@ -353,6 +416,7 @@
       "location": "上海市",
       "employment": "社招",
       "url": "https://hr.163.com/job-detail.html?id=77090",
+      "published_at": "2026-10-14",
       "matched": [
         "渲染"
       ],
@@ -368,8 +432,10 @@
       "location": "上海市",
       "employment": "社招",
       "url": "https://hr.163.com/job-detail.html?id=78911",
+      "published_at": "2026-09-16",
       "matched": [
-        "渲染"
+        "渲染",
+        "技术美术"
       ],
       "first_seen": "2026-12-23",
       "last_seen": "2026-12-23",
@@ -383,6 +449,7 @@
       "location": "上海市",
       "employment": "社招",
       "url": "https://hr.163.com/job-detail.html?id=72090",
+      "published_at": "2026-07-07",
       "matched": [
         "引擎"
       ],
@@ -398,6 +465,7 @@
       "location": "上海市",
       "employment": "社招",
       "url": "https://hr.163.com/job-detail.html?id=75676",
+      "published_at": "2026-04-23",
       "matched": [
         "引擎"
       ],
@@ -413,6 +481,7 @@
       "location": "上海市",
       "employment": "社招",
       "url": "https://hr.163.com/job-detail.html?id=70804",
+      "published_at": "2026-01-12",
       "matched": [
         "渲染",
         "引擎"
@@ -429,8 +498,523 @@
       "location": "上海市",
       "employment": "社招",
       "url": "https://hr.163.com/job-detail.html?id=62256",
+      "published_at": "2024-11-11",
       "matched": [
         "引擎"
+      ],
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "closed_on": null
+    },
+    {
+      "key": "mihoyo:7600",
+      "company": "米哈游",
+      "title": "技术美术（PCG）-UE5写实射击预研",
+      "category": "美术&表现类",
+      "location": "上海",
+      "employment": "社招",
+      "url": "https://jobs.mihoyo.com/#/position/7600",
+      "published_at": null,
+      "matched": [
+        "技术美术"
+      ],
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "closed_on": null
+    },
+    {
+      "key": "mihoyo:8828",
+      "company": "米哈游",
+      "title": "技术美术（灯光）-原神",
+      "category": "美术&表现类",
+      "location": "上海",
+      "employment": "社招",
+      "url": "https://jobs.mihoyo.com/#/position/8828",
+      "published_at": null,
+      "matched": [
+        "技术美术"
+      ],
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "closed_on": null
+    },
+    {
+      "key": "mihoyo:8742",
+      "company": "米哈游",
+      "title": "技术美术（场景特效）-原神",
+      "category": "美术&表现类",
+      "location": "上海",
+      "employment": "社招",
+      "url": "https://jobs.mihoyo.com/#/position/8742",
+      "published_at": null,
+      "matched": [
+        "技术美术"
+      ],
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "closed_on": null
+    },
+    {
+      "key": "mihoyo:9741",
+      "company": "米哈游",
+      "title": "技术美术（综合向）-3D风格化MOBA预研",
+      "category": "美术&表现类",
+      "location": "上海",
+      "employment": "社招",
+      "url": "https://jobs.mihoyo.com/#/position/9741",
+      "published_at": null,
+      "matched": [
+        "技术美术"
+      ],
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "closed_on": null
+    },
+    {
+      "key": "mihoyo:7601",
+      "company": "米哈游",
+      "title": "技术美术（综合）-UE5写实射击预研",
+      "category": "美术&表现类",
+      "location": "上海",
+      "employment": "社招",
+      "url": "https://jobs.mihoyo.com/#/position/7601",
+      "published_at": null,
+      "matched": [
+        "技术美术"
+      ],
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "closed_on": null
+    },
+    {
+      "key": "mihoyo:6422",
+      "company": "米哈游",
+      "title": "技术美术-源初之结",
+      "category": "美术&表现类",
+      "location": "上海",
+      "employment": "社招",
+      "url": "https://jobs.mihoyo.com/#/position/6422",
+      "published_at": null,
+      "matched": [
+        "技术美术"
+      ],
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "closed_on": null
+    },
+    {
+      "key": "mihoyo:1568",
+      "company": "米哈游",
+      "title": "技术美术（综合向）-星布谷地",
+      "category": "美术&表现类",
+      "location": "上海",
+      "employment": "社招",
+      "url": "https://jobs.mihoyo.com/#/position/1568",
+      "published_at": null,
+      "matched": [
+        "技术美术"
+      ],
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "closed_on": null
+    },
+    {
+      "key": "mihoyo:7265",
+      "company": "米哈游",
+      "title": "技术美术测试（子公司编制）-崩坏：因缘精灵",
+      "category": "质量管理类",
+      "location": "上海",
+      "employment": "社招",
+      "url": "https://jobs.mihoyo.com/#/position/7265",
+      "published_at": null,
+      "matched": [
+        "技术美术"
+      ],
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "closed_on": "2026-12-23"
+    },
+    {
+      "key": "tencent:2113570493499097088",
+      "company": "腾讯",
+      "title": "游戏技术美术",
+      "category": "设计",
+      "location": "上海",
+      "employment": "社招",
+      "url": "https://careers.tencent.com/jobdesc.html?postId=2113570493499097088",
+      "published_at": "2026-10-30",
+      "matched": [
+        "技术美术"
+      ],
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "closed_on": null
+    },
+    {
+      "key": "tencent:2114917593449152512",
+      "company": "腾讯",
+      "title": "《灰境行者》-技术美术（角色TA）",
+      "category": "设计",
+      "location": "上海",
+      "employment": "社招",
+      "url": "https://careers.tencent.com/jobdesc.html?postId=2114917593449152512",
+      "published_at": "2026-10-27",
+      "matched": [
+        "技术美术"
+      ],
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "closed_on": null
+    },
+    {
+      "key": "tencent:2114613766158200832",
+      "company": "腾讯",
+      "title": "《灰境行者》-资深技术美术 TA（场景向）",
+      "category": "设计",
+      "location": "上海",
+      "employment": "社招",
+      "url": "https://careers.tencent.com/jobdesc.html?postId=2114613766158200832",
+      "published_at": "2026-10-26",
+      "matched": [
+        "技术美术"
+      ],
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "closed_on": null
+    },
+    {
+      "key": "netease:80511",
+      "company": "网易游戏",
+      "title": "资深技术美术工程师（移动端资产优化）-极限战场",
+      "category": "游戏程序",
+      "location": "上海市",
+      "employment": "社招",
+      "url": "https://hr.163.com/job-detail.html?id=80511",
+      "published_at": "2026-12-15",
+      "matched": [
+        "技术美术"
+      ],
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "closed_on": null
+    },
+    {
+      "key": "netease:80457",
+      "company": "网易游戏",
+      "title": "资深技术美术工程师",
+      "category": "游戏艺术",
+      "location": "上海市",
+      "employment": "社招",
+      "url": "https://hr.163.com/job-detail.html?id=80457",
+      "published_at": "2026-12-11",
+      "matched": [
+        "技术美术"
+      ],
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "closed_on": null
+    },
+    {
+      "key": "netease:78853",
+      "company": "网易游戏",
+      "title": "资深技术美术工程师",
+      "category": "游戏艺术",
+      "location": "上海市",
+      "employment": "社招",
+      "url": "https://hr.163.com/job-detail.html?id=78853",
+      "published_at": "2026-11-27",
+      "matched": [
+        "技术美术"
+      ],
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "closed_on": null
+    },
+    {
+      "key": "netease:77585",
+      "company": "网易游戏",
+      "title": "资深技术美术工程师（绑定）",
+      "category": "游戏艺术",
+      "location": "上海市",
+      "employment": "社招",
+      "url": "https://hr.163.com/job-detail.html?id=77585",
+      "published_at": "2026-11-20",
+      "matched": [
+        "技术美术"
+      ],
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "closed_on": null
+    },
+    {
+      "key": "netease:76209",
+      "company": "网易游戏",
+      "title": "资深技术美术工程师",
+      "category": "游戏艺术",
+      "location": "上海市",
+      "employment": "社招",
+      "url": "https://hr.163.com/job-detail.html?id=76209",
+      "published_at": "2026-10-21",
+      "matched": [
+        "技术美术"
+      ],
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "closed_on": null
+    },
+    {
+      "key": "netease:78949",
+      "company": "网易游戏",
+      "title": "资深技术美术工程师（动作）",
+      "category": "游戏艺术",
+      "location": "上海市",
+      "employment": "社招",
+      "url": "https://hr.163.com/job-detail.html?id=78949",
+      "published_at": "2026-09-17",
+      "matched": [
+        "技术美术"
+      ],
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "closed_on": null
+    },
+    {
+      "key": "netease:78569",
+      "company": "网易游戏",
+      "title": "技术美术工程专家-在研",
+      "category": "游戏艺术",
+      "location": "上海市",
+      "employment": "社招",
+      "url": "https://hr.163.com/job-detail.html?id=78569",
+      "published_at": "2026-09-02",
+      "matched": [
+        "技术美术"
+      ],
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "closed_on": null
+    },
+    {
+      "key": "lilith:7706473719406283035",
+      "company": "莉莉丝",
+      "title": "高级引擎开发工程师（都市生活模拟）",
+      "category": "引擎",
+      "location": "上海",
+      "employment": "社招",
+      "url": "https://lilithgames.jobs.feishu.cn/career/position/7706473719406283035/detail",
+      "published_at": "2026-11-10",
+      "matched": [
+        "引擎"
+      ],
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "closed_on": null
+    },
+    {
+      "key": "lilith:7526834407438158134",
+      "company": "莉莉丝",
+      "title": "技术美术（AIGC）",
+      "category": "TA",
+      "location": "上海",
+      "employment": "社招",
+      "url": "https://lilithgames.jobs.feishu.cn/career/position/7526834407438158134/detail",
+      "published_at": "2025-07-14",
+      "matched": [
+        "技术美术"
+      ],
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "closed_on": null
+    },
+    {
+      "key": "papegames:7504978969059871013",
+      "company": "叠纸游戏",
+      "title": "技术美术-角色向-UE在研",
+      "category": "技术研发类",
+      "location": "上海",
+      "employment": "社招",
+      "url": "https://career.papegames.com/social/position/7504978969059871013/detail",
+      "published_at": "2025-05-16",
+      "matched": [
+        "技术美术"
+      ],
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "closed_on": null
+    },
+    {
+      "key": "moonton:7668570267127433478",
+      "company": "沐瞳",
+      "title": "【PC动作】高级引擎开发（渲染向）",
+      "category": "技术岗位",
+      "location": "上海",
+      "employment": "社招",
+      "url": "https://moonton.jobs.feishu.cn/index/position/7668570267127433478/detail",
+      "published_at": "2026-07-31",
+      "matched": [
+        "渲染",
+        "引擎"
+      ],
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "closed_on": null
+    },
+    {
+      "key": "moonton:7594406426556172594",
+      "company": "沐瞳",
+      "title": "【新项目-PC动作】高级引擎开发（PCG）",
+      "category": "技术岗位",
+      "location": "上海",
+      "employment": "社招",
+      "url": "https://moonton.jobs.feishu.cn/index/position/7594406426556172594/detail",
+      "published_at": "2026-01-12",
+      "matched": [
+        "引擎"
+      ],
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "closed_on": null
+    },
+    {
+      "key": "xd:7709088710004885786",
+      "company": "心动",
+      "title": "Unity 引擎 Leader（心动小镇）",
+      "category": "技术大类",
+      "location": "上海",
+      "employment": "社招",
+      "url": "https://xd-legacy.jobs.feishu.cn/index/position/7709088710004885786",
+      "published_at": "2026-11-17",
+      "matched": [
+        "引擎"
+      ],
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "closed_on": null
+    },
+    {
+      "key": "xd:7641436263602751785",
+      "company": "心动",
+      "title": "TapTap AI 引擎开发工程师（上海）",
+      "category": "技术大类",
+      "location": "上海",
+      "employment": "社招",
+      "url": "https://xd-legacy.jobs.feishu.cn/index/position/7641436263602751785",
+      "published_at": "2026-05-19",
+      "matched": [
+        "引擎"
+      ],
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "closed_on": null
+    },
+    {
+      "key": "hypergryph:07406281-01ce-4526-8406-e2429fd81de5",
+      "company": "鹰角",
+      "title": "生产导演（引擎）",
+      "category": "美术表现类",
+      "location": "上海市",
+      "employment": "社招",
+      "url": "https://app.mokahr.com/social-recruitment/hypergryph/26325?locale=zh-CN#/job/07406281-01ce-4526-8406-e2429fd81de5",
+      "published_at": "2026-12-15",
+      "matched": [
+        "引擎"
+      ],
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "closed_on": "2026-12-23"
+    },
+    {
+      "key": "hypergryph:cb54afb4-211b-48f5-b5bd-404ee0d52717",
+      "company": "鹰角",
+      "title": "高级UE引擎工具开发工程师",
+      "category": "程序技术类",
+      "location": "上海市",
+      "employment": "社招",
+      "url": "https://app.mokahr.com/social-recruitment/hypergryph/26325?locale=zh-CN#/job/cb54afb4-211b-48f5-b5bd-404ee0d52717",
+      "published_at": "2026-09-10",
+      "matched": [
+        "引擎"
+      ],
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "closed_on": null
+    },
+    {
+      "key": "hypergryph:1da3ee46-48c1-442e-825e-c07b15facc77",
+      "company": "鹰角",
+      "title": "资深引擎开发工程师（UE项目）",
+      "category": "程序技术类",
+      "location": "上海市",
+      "employment": "社招",
+      "url": "https://app.mokahr.com/social-recruitment/hypergryph/26325?locale=zh-CN#/job/1da3ee46-48c1-442e-825e-c07b15facc77",
+      "published_at": "2025-11-05",
+      "matched": [
+        "引擎"
+      ],
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "closed_on": null
+    },
+    {
+      "key": "hypergryph:eca1aadc-f36d-4aa3-8d21-c42c7c85d514",
+      "company": "鹰角",
+      "title": "次时代图形渲染专家（明日方舟：终末地）",
+      "category": "程序技术类",
+      "location": "上海市",
+      "employment": "社招",
+      "url": "https://app.mokahr.com/social-recruitment/hypergryph/26325?locale=zh-CN#/job/eca1aadc-f36d-4aa3-8d21-c42c7c85d514",
+      "published_at": "2025-07-07",
+      "matched": [
+        "渲染",
+        "图形"
+      ],
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "closed_on": null
+    },
+    {
+      "key": "hypergryph:183a010f-2ab1-46cb-beec-c17936deb205",
+      "company": "鹰角",
+      "title": "AI算法-3D/图形学方向",
+      "category": "程序技术类",
+      "location": "上海市",
+      "employment": "社招",
+      "url": "https://app.mokahr.com/social-recruitment/hypergryph/26325?locale=zh-CN#/job/183a010f-2ab1-46cb-beec-c17936deb205",
+      "published_at": "2026-02-13",
+      "matched": [
+        "图形"
+      ],
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "closed_on": null
+    },
+    {
+      "key": "hypergryph:7ac0d488-efc3-4405-ba7b-74b7759dacd8",
+      "company": "鹰角",
+      "title": "资深图形开发工程师（明日方舟：终末地）",
+      "category": "程序技术类",
+      "location": "上海市",
+      "employment": "社招",
+      "url": "https://app.mokahr.com/social-recruitment/hypergryph/26325?locale=zh-CN#/job/7ac0d488-efc3-4405-ba7b-74b7759dacd8",
+      "published_at": "2025-07-07",
+      "matched": [
+        "图形"
+      ],
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "closed_on": null
+    },
+    {
+      "key": "hypergryph:81a3b913-d525-456a-918d-355eeea0d4a3",
+      "company": "鹰角",
+      "title": "资深/专家图形开发工程师（UE项目）",
+      "category": "程序技术类",
+      "location": "上海市",
+      "employment": "社招",
+      "url": "https://app.mokahr.com/social-recruitment/hypergryph/26325?locale=zh-CN#/job/81a3b913-d525-456a-918d-355eeea0d4a3",
+      "published_at": "2025-07-07",
+      "matched": [
+        "图形"
       ],
       "first_seen": "2026-12-23",
       "last_seen": "2026-12-23",

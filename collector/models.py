@@ -37,6 +37,29 @@ def normalize_employment(text: str | None) -> str:
     return "其他"
 
 
+def normalize_date(value: object) -> str | None:
+    """把各来源的发布时间统一成 YYYY-MM-DD；无法识别时返回 None。"""
+    if value in (None, ""):
+        return None
+    if isinstance(value, (int, float)):
+        from datetime import datetime, timedelta, timezone
+        try:
+            ms = float(value)
+            if ms < 1e11:  # 秒级时间戳
+                ms *= 1000
+            dt = datetime.fromtimestamp(ms / 1000, tz=timezone(timedelta(hours=8)))
+            return dt.date().isoformat()
+        except (OverflowError, OSError, ValueError):
+            return None
+    m = re.search(r"(\d{4})[-/年.](\d{1,2})[-/月.](\d{1,2})", str(value))
+    if not m:
+        return None
+    try:
+        return date(int(m.group(1)), int(m.group(2)), int(m.group(3))).isoformat()
+    except ValueError:
+        return None
+
+
 def build_job(slug: str, company: str, raw: dict, today: str) -> dict:
     """由 RawJob 构造统一 Job 记录（matched 与日期字段由调用方补齐）。"""
     title = clean_text(raw.get("title", ""))
@@ -52,6 +75,7 @@ def build_job(slug: str, company: str, raw: dict, today: str) -> dict:
         "location": location,
         "employment": normalize_employment(employment_raw),
         "url": raw.get("url", ""),
+        "published_at": normalize_date(raw.get("published_at")),
         "matched": [],
         "first_seen": today,
         "last_seen": today,

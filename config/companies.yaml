@@ -1,5 +1,5 @@
 # 公司清单。adapter 字段对应 collector/adapters/<adapter>.py 里的模块。
-# mode: api（直连接口）| browser（预留，暂未实现）
+# mode: api（直连接口）| browser（Playwright 驱动浏览器抓取）
 - name: 米哈游
   slug: mihoyo
   adapter: mihoyo
@@ -13,6 +13,7 @@
   mode: api
   enabled: true
   careers_url: https://careers.tencent.com/
+  bg_include: [IEG]   # 只要游戏业务群（IEG），滤掉云/AI 平台方向的噪音
 
 - name: 网易游戏
   slug: netease
@@ -20,3 +21,49 @@
   mode: api
   enabled: true
   careers_url: https://hr.game.163.com/
+
+- name: 莉莉丝
+  slug: lilith
+  adapter: feishu
+  mode: browser
+  enabled: true
+  careers_url: https://lilithgames.jobs.feishu.cn/career
+  site_url: https://lilithgames.jobs.feishu.cn/career
+  detail_url: https://lilithgames.jobs.feishu.cn/career/position/{id}/detail
+
+- name: 叠纸游戏
+  slug: papegames
+  adapter: feishu
+  mode: browser
+  enabled: true
+  careers_url: https://career.papegames.com/social/position/list
+  site_url: https://career.papegames.com/social/position/list
+  detail_url: https://career.papegames.com/social/position/{id}/detail
+
+- name: 沐瞳
+  slug: moonton
+  adapter: feishu
+  mode: browser
+  enabled: true
+  careers_url: https://moonton.jobs.feishu.cn/index
+  site_url: https://moonton.jobs.feishu.cn/index
+  detail_url: https://moonton.jobs.feishu.cn/index/position/{id}/detail
+
+- name: 心动
+  slug: xd
+  adapter: feishu
+  mode: browser
+  enabled: true
+  careers_url: https://xd-legacy.jobs.feishu.cn/index/position/list
+  site_url: https://xd-legacy.jobs.feishu.cn/index/position/list
+  detail_url: https://xd-legacy.jobs.feishu.cn/index/position/{id}
+
+- name: 鹰角
+  slug: hypergryph
+  adapter: moka
+  mode: browser
+  enabled: true
+  careers_url: https://app.mokahr.com/social-recruitment/hypergryph/26325?locale=zh-CN#/jobs
+  site_url: https://app.mokahr.com/social-recruitment/hypergryph/26325?locale=zh-CN#/jobs
+  detail_url: https://app.mokahr.com/social-recruitment/hypergryph/26325?locale=zh-CN#/job/{id}
+  queries: [引擎, 渲染, 图形, 技术美术, 着色器, Shader, Vulkan, GPU, Rendering, Graphics]

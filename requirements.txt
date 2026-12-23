@@ -1,3 +1,4 @@
 requests
 PyYAML
 beautifulsoup4
+playwright
