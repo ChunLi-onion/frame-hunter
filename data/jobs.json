@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T16:43:36+08:00",
+  "generated_at": "2026-12-23T09:14:56+00:00",
   "sources": [
     {
       "company": "米哈游",
       "status": "ok",
-      "fetched": 655,
+      "fetched": 656,
       "matched": 10,
       "error": null,
       "new": 0
@@ -13,7 +13,7 @@
     {
       "company": "腾讯",
       "status": "ok",
-      "fetched": 1629,
+      "fetched": 1628,
       "matched": 4,
       "error": null,
       "new": 0
@@ -21,7 +21,7 @@
     {
       "company": "网易游戏",
       "status": "ok",
-      "fetched": 1378,
+      "fetched": 1380,
       "matched": 13,
       "error": null,
       "new": 0
