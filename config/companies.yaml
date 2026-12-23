@@ -1,0 +1,22 @@
+# 公司清单。adapter 字段对应 collector/adapters/<adapter>.py 里的模块。
+# mode: api（直连接口）| browser（预留，暂未实现）
+- name: 米哈游
+  slug: mihoyo
+  adapter: mihoyo
+  mode: api
+  enabled: true
+  careers_url: https://jobs.mihoyo.com/
+
+- name: 腾讯
+  slug: tencent
+  adapter: tencent
+  mode: api
+  enabled: true
+  careers_url: https://careers.tencent.com/
+
+- name: 网易游戏
+  slug: netease
+  adapter: netease
+  mode: api
+  enabled: true
+  careers_url: https://hr.game.163.com/

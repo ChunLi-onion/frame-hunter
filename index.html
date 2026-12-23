@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hunter · 渲染 / 引擎岗位情报台</title>
+  <meta name="description" content="上海游戏公司渲染、引擎、图形方向岗位的每日新增看板">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="top-inner">
+      <div class="brand">
+        <div class="logo" aria-hidden="true">H</div>
+        <div>
+          <h1>Hunter</h1>
+          <p>渲染 / 引擎 / 图形岗位情报台 · 上海</p>
+        </div>
+      </div>
+      <dl class="stats">
+        <div class="stat">
+          <dt>今日新增</dt>
+          <dd id="stat-new">–</dd>
+        </div>
+        <div class="stat">
+          <dt>7 天内新增</dt>
+          <dd id="stat-recent">–</dd>
+        </div>
+        <div class="stat">
+          <dt>在招岗位</dt>
+          <dd id="stat-active">–</dd>
+        </div>
+        <div class="stat stat-time">
+          <dt>最后更新</dt>
+          <dd id="stat-updated">–</dd>
+        </div>
+      </dl>
+    </div>
+  </header>
+
+  <main class="page">
+    <section id="health" class="health" aria-label="数据源状态"></section>
+
+    <section class="filters" aria-label="筛选">
+      <div class="filter-row">
+        <span class="filter-label">公司</span>
+        <div id="company-filters" class="chips"></div>
+      </div>
+      <div class="filter-row">
+        <span class="filter-label">关键词</span>
+        <div id="keyword-filters" class="chips"></div>
+      </div>
+      <div class="filter-row toggles">
+        <label class="switch">
+          <input type="checkbox" id="only-new">
+          <span>仅看 7 天内新增</span>
+        </label>
+        <label class="switch">
+          <input type="checkbox" id="show-closed">
+          <span>显示已下架</span>
+        </label>
+        <span id="result-count" class="result-count" aria-live="polite"></span>
+      </div>
+    </section>
+
+    <section id="job-list" class="job-list" aria-label="岗位列表"></section>
+    <p id="empty" class="empty" hidden>没有符合条件的岗位。放宽筛选试试。</p>
+    <p id="load-error" class="load-error" hidden></p>
+  </main>
+
+  <footer class="foot">
+    <p>数据来自各公司公开招聘页面，仅供个人求职参考 · 每日自动采集一次 · 不转载岗位全文</p>
+  </footer>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>

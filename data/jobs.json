@@ -1,0 +1,440 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-23T16:43:36+08:00",
+  "sources": [
+    {
+      "company": "米哈游",
+      "status": "ok",
+      "fetched": 655,
+      "matched": 10,
+      "error": null,
+      "new": 0
+    },
+    {
+      "company": "腾讯",
+      "status": "ok",
+      "fetched": 1629,
+      "matched": 4,
+      "error": null,
+      "new": 0
+    },
+    {
+      "company": "网易游戏",
+      "status": "ok",
+      "fetched": 1378,
+      "matched": 13,
+      "error": null,
+      "new": 0
+    }
+  ],
+  "jobs": [
+    {
+      "key": "mihoyo:5819",
+      "company": "米哈游",
+      "title": "引擎开发（工具链） -UE5写实射击预研",
+      "category": "程序&技术类",
+      "location": "上海",
+      "employment": "社招",
+      "url": "https://jobs.mihoyo.com/#/position/5819",
+      "matched": [
+        "引擎"
+      ],
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "closed_on": null
+    },
+    {
+      "key": "mihoyo:9659",
+      "company": "米哈游",
+      "title": "资深 Unreal 引擎开发（动画系统）-预研项目",
+      "category": "程序&技术类",
+      "location": "上海",
+      "employment": "社招",
+      "url": "https://jobs.mihoyo.com/#/position/9659",
+      "matched": [
+        "引擎"
+      ],
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "closed_on": null
+    },
+    {
+      "key": "mihoyo:5817",
+      "company": "米哈游",
+      "title": "引擎开发-绝区零",
+      "category": "程序&技术类",
+      "location": "上海",
+      "employment": "社招",
+      "url": "https://jobs.mihoyo.com/#/position/5817",
+      "matched": [
+        "引擎"
+      ],
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "closed_on": null
+    },
+    {
+      "key": "mihoyo:9666",
+      "company": "米哈游",
+      "title": "引擎开发（基建/优化方向）-3D风格化MOBA预研",
+      "category": "程序&技术类",
+      "location": "上海",
+      "employment": "社招",
+      "url": "https://jobs.mihoyo.com/#/position/9666",
+      "matched": [
+        "引擎"
+      ],
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "closed_on": null
+    },
+    {
+      "key": "mihoyo:9658",
+      "company": "米哈游",
+      "title": "资深 Unreal 引擎开发（基础系统）-预研项目",
+      "category": "程序&技术类",
+      "location": "上海",
+      "employment": "社招",
+      "url": "https://jobs.mihoyo.com/#/position/9658",
+      "matched": [
+        "引擎"
+      ],
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "closed_on": null
+    },
+    {
+      "key": "mihoyo:9526",
+      "company": "米哈游",
+      "title": "渲染开发-星布谷地",
+      "category": "程序&技术类",
+      "location": "上海",
+      "employment": "社招",
+      "url": "https://jobs.mihoyo.com/#/position/9526",
+      "matched": [
+        "渲染"
+      ],
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "closed_on": null
+    },
+    {
+      "key": "mihoyo:7735",
+      "company": "米哈游",
+      "title": "资深渲染开发-UE5写实射击预研",
+      "category": "程序&技术类",
+      "location": "上海",
+      "employment": "社招",
+      "url": "https://jobs.mihoyo.com/#/position/7735",
+      "matched": [
+        "渲染"
+      ],
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "closed_on": null
+    },
+    {
+      "key": "mihoyo:6333",
+      "company": "米哈游",
+      "title": "资深引擎开发-星布谷地",
+      "category": "程序&技术类",
+      "location": "上海",
+      "employment": "社招",
+      "url": "https://jobs.mihoyo.com/#/position/6333",
+      "matched": [
+        "引擎"
+      ],
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "closed_on": null
+    },
+    {
+      "key": "mihoyo:6282",
+      "company": "米哈游",
+      "title": "资深渲染开发-星布谷地",
+      "category": "程序&技术类",
+      "location": "上海",
+      "employment": "社招",
+      "url": "https://jobs.mihoyo.com/#/position/6282",
+      "matched": [
+        "渲染"
+      ],
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "closed_on": null
+    },
+    {
+      "key": "mihoyo:5640",
+      "company": "米哈游",
+      "title": "资深引擎开发-原神",
+      "category": "程序&技术类",
+      "location": "上海",
+      "employment": "社招",
+      "url": "https://jobs.mihoyo.com/#/position/5640",
+      "matched": [
+        "引擎"
+      ],
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "closed_on": null
+    },
+    {
+      "key": "tencent:2102663178751229952",
+      "company": "腾讯",
+      "title": "资深UE引擎开发工程师",
+      "category": "技术",
+      "location": "上海",
+      "employment": "社招",
+      "url": "https://careers.tencent.com/jobdesc.html?postId=2102663178751229952",
+      "matched": [
+        "引擎"
+      ],
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "closed_on": null
+    },
+    {
+      "key": "tencent:2094710381053394944",
+      "company": "腾讯",
+      "title": "游戏引擎-高级工程师（深圳/上海/北京）",
+      "category": "技术",
+      "location": "上海",
+      "employment": "社招",
+      "url": "https://careers.tencent.com/jobdesc.html?postId=2094710381053394944",
+      "matched": [
+        "引擎"
+      ],
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "closed_on": null
+    },
+    {
+      "key": "tencent:2112811647805599744",
+      "company": "腾讯",
+      "title": "图形引擎高级工程师",
+      "category": "技术",
+      "location": "上海",
+      "employment": "社招",
+      "url": "https://careers.tencent.com/jobdesc.html?postId=2112811647805599744",
+      "matched": [
+        "引擎",
+        "图形"
+      ],
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "closed_on": null
+    },
+    {
+      "key": "tencent:2082308285108764672",
+      "company": "腾讯",
+      "title": "灰境行者-UE5手游引擎开发工程师-新星引力计划",
+      "category": "技术",
+      "location": "上海",
+      "employment": "社招",
+      "url": "https://careers.tencent.com/jobdesc.html?postId=2082308285108764672",
+      "matched": [
+        "引擎"
+      ],
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "closed_on": null
+    },
+    {
+      "key": "netease:78388",
+      "company": "网易游戏",
+      "title": "资深技术美术工程师（角色渲染）-极限战场",
+      "category": "游戏艺术",
+      "location": "上海市",
+      "employment": "社招",
+      "url": "https://hr.163.com/job-detail.html?id=78388",
+      "matched": [
+        "渲染"
+      ],
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "closed_on": null
+    },
+    {
+      "key": "netease:65340",
+      "company": "网易游戏",
+      "title": "游戏客户端、引擎开发工程师（极限战场）",
+      "category": "游戏程序",
+      "location": "上海市",
+      "employment": "社招",
+      "url": "https://hr.163.com/job-detail.html?id=65340",
+      "matched": [
+        "引擎"
+      ],
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "closed_on": null
+    },
+    {
+      "key": "netease:77573",
+      "company": "网易游戏",
+      "title": "资深技术美术（角色渲染-7日世界）",
+      "category": "游戏程序",
+      "location": "上海市",
+      "employment": "社招",
+      "url": "https://hr.163.com/job-detail.html?id=77573",
+      "matched": [
+        "渲染"
+      ],
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "closed_on": null
+    },
+    {
+      "key": "netease:79397",
+      "company": "网易游戏",
+      "title": "资深引擎工具开发工程师（明日之后）",
+      "category": "游戏程序",
+      "location": "上海市",
+      "employment": "社招",
+      "url": "https://hr.163.com/job-detail.html?id=79397",
+      "matched": [
+        "引擎"
+      ],
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "closed_on": null
+    },
+    {
+      "key": "netease:67502",
+      "company": "网易游戏",
+      "title": "资深渲染引擎开发工程师（光照）",
+      "category": "游戏程序",
+      "location": "上海市",
+      "employment": "社招",
+      "url": "https://hr.163.com/job-detail.html?id=67502",
+      "matched": [
+        "渲染",
+        "引擎"
+      ],
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "closed_on": null
+    },
+    {
+      "key": "netease:75444",
+      "company": "网易游戏",
+      "title": "资深引擎开发工程师/专家（模型或特效系统方向）",
+      "category": "游戏程序",
+      "location": "上海市",
+      "employment": "社招",
+      "url": "https://hr.163.com/job-detail.html?id=75444",
+      "matched": [
+        "引擎"
+      ],
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "closed_on": null
+    },
+    {
+      "key": "netease:75663",
+      "company": "网易游戏",
+      "title": "资深引擎开发（7日世界）",
+      "category": "游戏程序",
+      "location": "上海市",
+      "employment": "社招",
+      "url": "https://hr.163.com/job-detail.html?id=75663",
+      "matched": [
+        "引擎"
+      ],
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "closed_on": null
+    },
+    {
+      "key": "netease:77090",
+      "company": "网易游戏",
+      "title": "角色渲染TA（7日世界）",
+      "category": "游戏程序",
+      "location": "上海市",
+      "employment": "社招",
+      "url": "https://hr.163.com/job-detail.html?id=77090",
+      "matched": [
+        "渲染"
+      ],
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "closed_on": null
+    },
+    {
+      "key": "netease:78911",
+      "company": "网易游戏",
+      "title": "资深技术美术工程师（角色渲染）-在研项目",
+      "category": "游戏艺术",
+      "location": "上海市",
+      "employment": "社招",
+      "url": "https://hr.163.com/job-detail.html?id=78911",
+      "matched": [
+        "渲染"
+      ],
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "closed_on": null
+    },
+    {
+      "key": "netease:72090",
+      "company": "网易游戏",
+      "title": "客户端引擎开发",
+      "category": "游戏程序",
+      "location": "上海市",
+      "employment": "社招",
+      "url": "https://hr.163.com/job-detail.html?id=72090",
+      "matched": [
+        "引擎"
+      ],
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "closed_on": null
+    },
+    {
+      "key": "netease:75676",
+      "company": "网易游戏",
+      "title": "资深引擎研发工程师",
+      "category": "游戏程序",
+      "location": "上海市",
+      "employment": "社招",
+      "url": "https://hr.163.com/job-detail.html?id=75676",
+      "matched": [
+        "引擎"
+      ],
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "closed_on": null
+    },
+    {
+      "key": "netease:70804",
+      "company": "网易游戏",
+      "title": "资深引擎开发工程师（渲染）",
+      "category": "游戏程序",
+      "location": "上海市",
+      "employment": "社招",
+      "url": "https://hr.163.com/job-detail.html?id=70804",
+      "matched": [
+        "渲染",
+        "引擎"
+      ],
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "closed_on": null
+    },
+    {
+      "key": "netease:62256",
+      "company": "网易游戏",
+      "title": "游戏技术开发岗（引擎/客户端/服务器）",
+      "category": "游戏程序",
+      "location": "上海市",
+      "employment": "社招",
+      "url": "https://hr.163.com/job-detail.html?id=62256",
+      "matched": [
+        "引擎"
+      ],
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "closed_on": null
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+# 过滤规则：只作用于岗位标题与元数据，不读 JD 正文。
+# include 宁宽勿窄，误报靠 exclude 收紧；一次只调一个词。
+
+include:
+  - 渲染
+  - 引擎
+  - 图形
+  - 光追
+  - 着色器
+  - Rendering
+  - Graphics
+  - Shader
+  - Vulkan
+  - GPU
+  - DX12
+  - DirectX
+
+exclude:
+  # 通用噪音
+  - 图形化
+  - 商务
+  - 销售
+  - 市场
+  - 引擎测试
+  # 云 / AI 基础设施方向
+  - 产品经理
+  - 运维
+  - 高性能计算
+  - Infra
+  - 推理框架
+  - 搜索引擎
+  - AI搜索
+  - AI引擎
+  - Agent
+  # 美术方向
+  - 原画
+
+# 岗位地点包含任一即可（"上海、北京" 算命中上海）
+location_include:
+  - 上海
+
+# 归一化后的用工类型：社招 / 校招 / 实习 / 其他
+employment_include:
+  - 社招
