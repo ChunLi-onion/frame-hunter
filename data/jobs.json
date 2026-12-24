@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T19:13:21+08:00",
+  "generated_at": "2026-12-24T07:12:07+00:00",
   "sources": [
     {
       "company": "米哈游",
       "status": "ok",
-      "fetched": 657,
+      "fetched": 649,
       "matched": 17,
       "error": null,
       "new": 0
@@ -13,15 +13,15 @@
     {
       "company": "腾讯",
       "status": "ok",
-      "fetched": 820,
-      "matched": 7,
+      "fetched": 811,
+      "matched": 8,
       "error": null,
-      "new": 0
+      "new": 1
     },
     {
       "company": "网易游戏",
       "status": "ok",
-      "fetched": 1380,
+      "fetched": 1366,
       "matched": 20,
       "error": null,
       "new": 0
@@ -29,7 +29,7 @@
     {
       "company": "莉莉丝",
       "status": "ok",
-      "fetched": 87,
+      "fetched": 85,
       "matched": 2,
       "error": null,
       "new": 0
@@ -37,7 +37,7 @@
     {
       "company": "叠纸游戏",
       "status": "ok",
-      "fetched": 317,
+      "fetched": 304,
       "matched": 1,
       "error": null,
       "new": 0
@@ -53,7 +53,7 @@
     {
       "company": "心动",
       "status": "ok",
-      "fetched": 35,
+      "fetched": 36,
       "matched": 2,
       "error": null,
       "new": 0
@@ -69,6 +69,23 @@
   ],
   "jobs": [
     {
+      "key": "tencent:2135988809677066240",
+      "company": "腾讯",
+      "title": "ARC Raiders(弧光猎人)-GPU崩溃诊断/渲染稳定性分析工程师",
+      "category": "技术",
+      "location": "上海",
+      "employment": "社招",
+      "url": "https://careers.tencent.com/jobdesc.html?postId=2135988809677066240",
+      "published_at": "2026-12-24",
+      "matched": [
+        "渲染",
+        "GPU"
+      ],
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "closed_on": null
+    },
+    {
       "key": "mihoyo:5819",
       "company": "米哈游",
       "title": "引擎开发（工具链） -UE5写实射击预研",
@@ -81,7 +98,7 @@
         "引擎"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "closed_on": null
     },
     {
@@ -97,7 +114,7 @@
         "引擎"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "closed_on": null
     },
     {
@@ -113,7 +130,7 @@
         "引擎"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "closed_on": null
     },
     {
@@ -129,7 +146,7 @@
         "引擎"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "closed_on": null
     },
     {
@@ -145,7 +162,7 @@
         "引擎"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "closed_on": null
     },
     {
@@ -161,7 +178,7 @@
         "渲染"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "closed_on": null
     },
     {
@@ -177,7 +194,7 @@
         "渲染"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "closed_on": null
     },
     {
@@ -193,7 +210,7 @@
         "引擎"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "closed_on": null
     },
     {
@@ -209,7 +226,7 @@
         "渲染"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "closed_on": null
     },
     {
@@ -225,7 +242,7 @@
         "引擎"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "closed_on": null
     },
     {
@@ -241,7 +258,7 @@
         "引擎"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "closed_on": null
     },
     {
@@ -257,7 +274,7 @@
         "引擎"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "closed_on": null
     },
     {
@@ -274,7 +291,7 @@
         "图形"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "closed_on": null
     },
     {
@@ -290,7 +307,7 @@
         "引擎"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "closed_on": null
     },
     {
@@ -307,7 +324,7 @@
         "技术美术"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "closed_on": null
     },
     {
@@ -323,7 +340,7 @@
         "引擎"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "closed_on": null
     },
     {
@@ -340,7 +357,7 @@
         "技术美术"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "closed_on": null
     },
     {
@@ -356,7 +373,7 @@
         "引擎"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "closed_on": null
     },
     {
@@ -373,7 +390,7 @@
         "引擎"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "closed_on": null
     },
     {
@@ -389,7 +406,7 @@
         "引擎"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "closed_on": null
     },
     {
@@ -405,7 +422,7 @@
         "引擎"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "closed_on": null
     },
     {
@@ -421,7 +438,7 @@
         "渲染"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "closed_on": null
     },
     {
@@ -438,7 +455,7 @@
         "技术美术"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "closed_on": null
     },
     {
@@ -454,7 +471,7 @@
         "引擎"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "closed_on": null
     },
     {
@@ -470,7 +487,7 @@
         "引擎"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "closed_on": null
     },
     {
@@ -487,7 +504,7 @@
         "引擎"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "closed_on": null
     },
     {
@@ -503,7 +520,7 @@
         "引擎"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "closed_on": null
     },
     {
@@ -519,7 +536,7 @@
         "技术美术"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "closed_on": null
     },
     {
@@ -535,7 +552,7 @@
         "技术美术"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "closed_on": null
     },
     {
@@ -551,7 +568,7 @@
         "技术美术"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "closed_on": null
     },
     {
@@ -567,7 +584,7 @@
         "技术美术"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "closed_on": null
     },
     {
@@ -583,7 +600,7 @@
         "技术美术"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "closed_on": null
     },
     {
@@ -599,7 +616,7 @@
         "技术美术"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "closed_on": null
     },
     {
@@ -615,7 +632,7 @@
         "技术美术"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "closed_on": null
     },
     {
@@ -647,7 +664,7 @@
         "技术美术"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "closed_on": null
     },
     {
@@ -663,7 +680,7 @@
         "技术美术"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "closed_on": null
     },
     {
@@ -679,7 +696,7 @@
         "技术美术"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "closed_on": null
     },
     {
@@ -695,7 +712,7 @@
         "技术美术"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "closed_on": null
     },
     {
@@ -711,7 +728,7 @@
         "技术美术"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "closed_on": null
     },
     {
@@ -727,7 +744,7 @@
         "技术美术"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "closed_on": null
     },
     {
@@ -743,7 +760,7 @@
         "技术美术"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "closed_on": null
     },
     {
@@ -759,7 +776,7 @@
         "技术美术"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "closed_on": null
     },
     {
@@ -775,7 +792,7 @@
         "技术美术"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "closed_on": null
     },
     {
@@ -791,7 +808,7 @@
         "技术美术"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "closed_on": null
     },
     {
@@ -807,7 +824,7 @@
         "引擎"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "closed_on": null
     },
     {
@@ -823,7 +840,7 @@
         "技术美术"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "closed_on": null
     },
     {
@@ -839,7 +856,7 @@
         "技术美术"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "closed_on": null
     },
     {
@@ -856,7 +873,7 @@
         "引擎"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "closed_on": null
     },
     {
@@ -872,7 +889,7 @@
         "引擎"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "closed_on": null
     },
     {
@@ -888,7 +905,7 @@
         "引擎"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "closed_on": null
     },
     {
@@ -904,7 +921,7 @@
         "引擎"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "closed_on": null
     },
     {
@@ -936,7 +953,7 @@
         "引擎"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "closed_on": null
     },
     {
@@ -952,7 +969,7 @@
         "引擎"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "closed_on": null
     },
     {
@@ -969,7 +986,7 @@
         "图形"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "closed_on": null
     },
     {
@@ -985,7 +1002,7 @@
         "图形"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "closed_on": null
     },
     {
@@ -1001,7 +1018,7 @@
         "图形"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "closed_on": null
     },
     {
@@ -1017,7 +1034,7 @@
         "图形"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "closed_on": null
     }
   ]
